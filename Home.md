@@ -1,5 +1,20 @@
 Welcome to the bitproto wiki!
 
+## Running BT with private torrents
+
+http://bootstrike.com/Articles/CreateTorrent/
+
+
+https://lifehacker.com/how-to-create-a-super-private-bittorrent-community-for-5952148
+
+https://www.pcmag.com/how-to/beyond-the-pirate-bay-what-is-a-private-bittorrent-tracker
+
+https://www.ghacks.net/2019/09/20/how-to-create-a-private-torrent-using-qbittorrent/
+
+https://www.howtogeek.com/howto/33597/bittorrent-for-beginners-share-large-files-using-your-own-private-tracker/
+
+
+## BT....
 https://py3createtorrent.readthedocs.io/en/latest/user.html
 
 
