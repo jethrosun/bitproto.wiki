@@ -1,5 +1,15 @@
 Welcome to the bitproto wiki!
 
+# BT
+
+## BT with qBT
+
+https://github.com/qbittorrent/qBittorrent/wiki/How-to-use-qBittorrent-as-a-tracker
+
+https://www.linuxbabe.com/ubuntu/install-qbittorrent-ubuntu-18-04-desktop-server
+
+
+
 ## Running BT with private torrents
 
 http://bootstrike.com/Articles/CreateTorrent/
@@ -13,11 +23,11 @@ https://www.ghacks.net/2019/09/20/how-to-create-a-private-torrent-using-qbittorr
 
 https://www.howtogeek.com/howto/33597/bittorrent-for-beginners-share-large-files-using-your-own-private-tracker/
 
+## trackerless BT
 
-## BT....
+
+# BT in general....
 https://py3createtorrent.readthedocs.io/en/latest/user.html
-
-
 
 
 https://github.com/rakshasa/rtorrent/wiki/User-Guide
