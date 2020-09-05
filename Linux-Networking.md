@@ -1,7 +1,8 @@
 
 sysctl net.ipv4.icmp_echo_ignore_broadcasts = 0
 
-To change it, add it to /etc/sysctl.conf
+To change it, add this line to /etc/sysctl.conf.
+Then reload: sysctl -p /etc/sysctl.conf
 
 ## Reference:
 
