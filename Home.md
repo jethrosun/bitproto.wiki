@@ -2,6 +2,16 @@ Welcome to the bitproto wiki!
 
 # BT
 
+## other BT clients
+
+https://github.com/rakshasa/rtorrent
+
+https://linuxhomeserver.com/applications/install-torrent-client/
+
+https://linuxconfig.org/ubuntu-20-04-list-of-torrent-clients
+
+
+
 ## BT with qBT
 
 https://github.com/qbittorrent/qBittorrent/wiki/How-to-use-qBittorrent-as-a-tracker
