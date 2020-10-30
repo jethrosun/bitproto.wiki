@@ -1,0 +1,1 @@
+https://dev.deluge-torrent.org/wiki/Installing/Source
